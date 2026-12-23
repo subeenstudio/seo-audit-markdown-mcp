@@ -1,0 +1,49 @@
+{
+  "manifest_version": "0.4",
+  "name": "seo-audit-markdown",
+  "display_name": "SEO Audit (Markdown)",
+  "version": "1.0.0",
+  "description": "Offline 100-point SEO & readability audit for Markdown articles: score, grade, fixes.",
+  "long_description": "Audit a Markdown article before publishing. Gives a 0-100 SEO & readability score, a letter grade, a category breakdown, metrics and prioritized P0/P1/P2 fixes: title and meta length, keyword placement and density, heading structure, paragraph length, Flesch reading ease, internal/external links, image alt text, JSON-LD schema, FAQ schema match, affiliate disclosure and author/date.\n\nRuns locally and offline, Python standard library only.",
+  "author": {
+    "name": "SuBeen Studio",
+    "url": "https://github.com/subeenstudio"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/subeenstudio/seo-audit-markdown-mcp"
+  },
+  "homepage": "https://github.com/subeenstudio/seo-audit-markdown-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "markdown", "audit", "readability", "content-marketing"],
+  "tools": [
+    {
+      "name": "audit_markdown",
+      "description": "Run an offline 100-point pre-publish SEO & readability audit on a Markdown article."
+    },
+    {
+      "name": "get_scoring_rubric",
+      "description": "Return the 100-point scoring rubric (categories, checks, max points)."
+    }
+  ],
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "python3",
+      "args": ["${__dirname}/server.py"],
+      "platform_overrides": {
+        "win32": {
+          "command": "python",
+          "args": ["${__dirname}/server.py"]
+        }
+      }
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "python": ">=3.9"
+    }
+  }
+}

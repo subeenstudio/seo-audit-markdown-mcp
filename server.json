@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.subeenstudio/seo-audit-markdown",
+  "title": "SEO Audit (Markdown)",
+  "description": "Offline 100-point SEO & readability audit for Markdown articles: score, grade, fixes.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/subeenstudio/seo-audit-markdown-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/subeenstudio/seo-audit-markdown-mcp/releases/download/v1.0.0/seo-audit-markdown-mcp-1.0.0.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "f54d7181459dd4662774a8f5a300791b2d3095d22f745405ba007135cad46034",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
