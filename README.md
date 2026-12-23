@@ -64,6 +64,12 @@ The result includes a `fixes` object grouped by priority:
 
 Official MCP Registry name: **`io.github.subeenstudio/seo-audit-markdown`** (see `server.json`).
 
+## Glama
+
+[![seo-audit-markdown MCP server](https://glama.ai/mcp/servers/subeenstudio/seo-audit-markdown-mcp/badges/score.svg)](https://glama.ai/mcp/servers/subeenstudio/seo-audit-markdown-mcp)
+
+View the listing and quality score on [Glama](https://glama.ai/mcp/servers/subeenstudio/seo-audit-markdown-mcp), or test the server with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
